@@ -14,10 +14,3 @@ console.log(comInfra?.modelo);
 console.log("-------------");
 console.log(valor);
 console.log("-------------");
-
-
-
-
-// const temSensor = aparelhos.filter(item => item.sensores === 'NFC');
-
-// console.log(temSensor);
